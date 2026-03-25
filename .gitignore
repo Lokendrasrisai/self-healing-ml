@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+mlruns/
+.streamlit/
+outputs/*.html
+models/*.joblib
+data/batches/*.csv
+data/processed/*.csv
+reports/*.json
