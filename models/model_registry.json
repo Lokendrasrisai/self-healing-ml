@@ -1,5 +1,5 @@
 {
-  "production_model": "v9_batch_08",
+  "production_model": "v17_batch_08",
   "versions": [
     {
       "version": "v1_baseline",
@@ -108,6 +108,102 @@
       },
       "reason": "Promoted after batch 8",
       "artifact_path": "/Users/lokendrasrisaibethu/Downloads/self-healing-ml/models/v9_batch_08.joblib"
+    },
+    {
+      "version": "v1_baseline",
+      "metrics": {
+        "accuracy": 0.79,
+        "f1": 0.6533700137551581,
+        "precision": 0.6436314363143631,
+        "recall": 0.6634078212290503,
+        "roc_auc": 0.8512644475112462
+      },
+      "reason": "Initial baseline training",
+      "artifact_path": "/Users/lokendrasrisaibethu/Downloads/self-healing-ml/models/production_model.joblib"
+    },
+    {
+      "version": "v11_batch_02",
+      "metrics": {
+        "accuracy": 0.7931159420289855,
+        "f1": 0.6533090467516697,
+        "precision": 0.6609336609336609,
+        "recall": 0.6458583433373349,
+        "roc_auc": 0.838783671226664
+      },
+      "reason": "Promoted after batch 2",
+      "artifact_path": "/Users/lokendrasrisaibethu/Downloads/self-healing-ml/models/v11_batch_02.joblib"
+    },
+    {
+      "version": "v12_batch_03",
+      "metrics": {
+        "accuracy": 0.7897435897435897,
+        "f1": 0.6579770594369134,
+        "precision": 0.6586638830897703,
+        "recall": 0.6572916666666667,
+        "roc_auc": 0.8470182291666667
+      },
+      "reason": "Promoted after batch 3",
+      "artifact_path": "/Users/lokendrasrisaibethu/Downloads/self-healing-ml/models/v12_batch_03.joblib"
+    },
+    {
+      "version": "v13_batch_04",
+      "metrics": {
+        "accuracy": 0.7574074074074074,
+        "f1": 0.6716791979949874,
+        "precision": 0.6733668341708543,
+        "recall": 0.67,
+        "roc_auc": 0.8287169117647057
+      },
+      "reason": "Promoted after batch 4",
+      "artifact_path": "/Users/lokendrasrisaibethu/Downloads/self-healing-ml/models/v13_batch_04.joblib"
+    },
+    {
+      "version": "v14_batch_05",
+      "metrics": {
+        "accuracy": 0.8027777777777778,
+        "f1": 0.7677208287895311,
+        "precision": 0.7822222222222223,
+        "recall": 0.7537473233404711,
+        "roc_auc": 0.8747166146763032
+      },
+      "reason": "Promoted after batch 5",
+      "artifact_path": "/Users/lokendrasrisaibethu/Downloads/self-healing-ml/models/v14_batch_05.joblib"
+    },
+    {
+      "version": "v15_batch_06",
+      "metrics": {
+        "accuracy": 0.8222222222222222,
+        "f1": 0.816793893129771,
+        "precision": 0.84251968503937,
+        "recall": 0.7925925925925926,
+        "roc_auc": 0.8871296296296297
+      },
+      "reason": "Promoted after batch 6",
+      "artifact_path": "/Users/lokendrasrisaibethu/Downloads/self-healing-ml/models/v15_batch_06.joblib"
+    },
+    {
+      "version": "v16_batch_07",
+      "metrics": {
+        "accuracy": 0.7648148148148148,
+        "f1": 0.7514677103718199,
+        "precision": 0.7695390781563126,
+        "recall": 0.734225621414914,
+        "roc_auc": 0.8496143297026202
+      },
+      "reason": "Promoted after batch 7",
+      "artifact_path": "/Users/lokendrasrisaibethu/Downloads/self-healing-ml/models/v16_batch_07.joblib"
+    },
+    {
+      "version": "v17_batch_08",
+      "metrics": {
+        "accuracy": 0.7916666666666666,
+        "f1": 0.7524752475247525,
+        "precision": 0.76,
+        "recall": 0.7450980392156863,
+        "roc_auc": 0.8712176228516098
+      },
+      "reason": "Promoted after batch 8",
+      "artifact_path": "/Users/lokendrasrisaibethu/Downloads/self-healing-ml/models/v17_batch_08.joblib"
     }
   ]
 }
